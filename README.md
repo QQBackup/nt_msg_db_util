@@ -291,3 +291,8 @@ uv sync
 - 密钥、数据库文件、QQ 号、NT UID、昵称和聊天内容均属于敏感数据，请勿提交到公开仓库；
 - 运行 `2.slim.py` 前请确认已备份原始库；输出库会永久移除 `group_msg_table` 中的消息；
 - 字段报告中的统计数字对应研究快照，换用其他 NTQQ 版本或数据库后应重新验证，不应直接依赖未标记为已验证的语义。
+
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=qqbackup/nt_msg_db_util&type=date&legend=top-left)](https://www.star-history.com/?repos=qqbackup%2Fnt_msg_db_util&type=date&legend=top-left)
